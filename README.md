@@ -53,6 +53,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - **[Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox)** - A Kubernetes Native project providing a Sandbox Custom Resource Definition (CRD) to manage isolated, stateful workloads for AI agents.
 - **[Agent-Infra Sandbox](https://github.com/agent-infra/sandbox)** - An "All-In-One" sandbox combining Browser, Shell, VSCode, and File System access in a single Docker container, optimized for agentic tasks.
 - **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** - Formerly OpenDevin, this platform includes a secure runtime environment for autonomous coding agents to operate without accessing the host machine's sensitive files.
+- **[TartarOS](https://github.com/carlostapiacl/tartaros)** - A local sandbox for coding agents in one Rust binary (Landlock and seccomp on Linux, Seatbelt on macOS) that keeps credentials unreadable, limits egress to listed domains and keeps git hooks and agent configs read-only. Alpha.
 
 ## 🚧 Guardrails & Compliance
 *Middleware to enforce business logic and safety policies on inputs and outputs.*
@@ -66,12 +67,15 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 *Resources to evaluate agent security performance.*
 
 - **[CVE Bench](https://github.com/uiuc-kang-lab/cve-bench)** - A benchmark for evaluating an AI agent's ability to exploit real-world web application vulnerabilities (useful for testing defensive agents).
+- **[sandbox-conformance](https://github.com/carlostapiacl/sandbox-conformance)** - An open lab that measures sandboxes for coding agents (sandbox-runtime, nono, Codex CLI, landrun, TartarOS) with runnable attack and control contracts, run with and without the sandbox.
 
 ## 🆔 Identity & Authentication
 *Tools to manage agent identity (non-human identities).*
 
 - **[WSO2](https://github.com/wso2)** - An identity management solution that treats AI agents as first-class identities, enabling secure authentication and authorization for agent actions.
 - **[OneCLI](https://github.com/onecli/onecli)** - Open-source credential vault for AI agents. A Rust HTTP gateway intercepts agent requests and injects API credentials transparently, so agents never handle raw keys. Supports per-agent scoped tokens and AES-256-GCM encryption at rest.
+- **[keyreeve](https://github.com/carlostapiacl/keyreeve)** - A macOS key vault for agents: keys are sealed with the Secure Enclave and a local proxy adds the real key only on requests to its provider, so the agent never sees it. Alpha.
+- **[seisin](https://github.com/carlostapiacl/seisin)** - Gives each coding agent role its own folders and keys in a shared repository, enforced by an OS sandbox, and names the owner when a write is denied.
 
 ---
 
