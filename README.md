@@ -66,6 +66,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 *Resources to evaluate agent security performance.*
 
 - **[CVE Bench](https://github.com/uiuc-kang-lab/cve-bench)** - A benchmark for evaluating an AI agent's ability to exploit real-world web application vulnerabilities (useful for testing defensive agents).
+- **[agentest](https://github.com/srpadmanabhuni/agentest)** - pytest for AI Agents, v3.9.0: 165 deterministic tests on agent traces, no LLM judge required, covering prompt injection and excessive agency.
 
 ## 🆔 Identity & Authentication
 *Tools to manage agent identity (non-human identities).*
