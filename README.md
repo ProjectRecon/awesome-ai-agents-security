@@ -26,6 +26,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - **[AgentGateway](https://github.com/agentgateway/agentgateway)** - A Linux Foundation project providing an AI-native proxy for secure connectivity (A2A & MCP protocols). It adds RBAC, observability, and policy enforcement to agent-tool interactions.
 - **[Envoy AI Gateway](https://gateway.envoyproxy.io/)** - An Envoy-based gateway that manages request traffic to GenAI services, providing a control point for rate limiting and policy enforcement.
 - **[Immunity Agent](https://github.com/PrismorSec/immunity-agent)** - Security-focused AI agent runtime for scanning prompt injection, MCP risks, unsafe package installs, and dangerous agent actions before execution.
+- **[ORI Sovereign Garden](https://ori-sovereign-portal.chanathep-b.workers.dev/)** - Live deterministic AI Guardrail Scanner (prompt injection, secret/key leak, dangerous shell) + Golem Firewall & NIST ML-DSA-65 signed attestation receipts with a free web demo (`/api/v1/guardrail/scan`) and x402 v2 API ([GitHub](https://github.com/chanathepb-netizen/ori-sovereign-portal)).
 
 ## ⚔️ Red Teaming & Vulnerability Scanners
 *Offensive tools to test agents for security flaws, loop conditions, and unauthorized actions.*
