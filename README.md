@@ -45,6 +45,8 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - **[Agent Bound](https://github.com/ElPaisano/agent-bound)** - A design-time analysis tool that calculates "Agentic Entropy"—a metric to quantify the unpredictability and risk of infinite loops or unconstrained actions in agent architectures.
 - **[Checkov](https://github.com/bridgecrewio/checkov)** - While primarily for IaC, Checkov includes policies for scanning AI infrastructure and configurations to prevent misconfigurations in deployment.
 - **[ATR (Agent Threat Rules)](https://github.com/Agent-Threat-Rule/agent-threat-rules)** - 108 open-source regex detection rules for AI agent threats (prompt injection, tool poisoning, credential exfiltration, skill compromise). <1ms per scan. Adopted by Cisco AI Defense.
+- **[HailBytes MCP Security Scanner](https://github.com/HailBytes/mcp-security-scanner)** - CLI that scans MCP server configurations for overprivileged tools, missing authentication, prompt-injection surface and insecure transport defaults.
+- **[mcp-config-scan-action](https://github.com/HailBytes/mcp-config-scan-action)** - GitHub Action that scans MCP server and client configs in CI for secrets, unpinned packages, prompt injection and the lethal trifecta, with SARIF output.
 
 ## 📦 Sandboxing & Isolation Environments
 *Secure runtimes to prevent agents from damaging the host system during code execution.*
