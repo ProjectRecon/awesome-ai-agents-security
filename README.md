@@ -27,6 +27,8 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - **[Envoy AI Gateway](https://gateway.envoyproxy.io/)** - An Envoy-based gateway that manages request traffic to GenAI services, providing a control point for rate limiting and policy enforcement.
 - **[Immunity Agent](https://github.com/PrismorSec/immunity-agent)** - Security-focused AI agent runtime for scanning prompt injection, MCP risks, unsafe package installs, and dangerous agent actions before execution.
 
+- **[Axivow](https://github.com/UzJu/Axivow)** - Open-source, self-hosted AIDR platform that discovers AI agents, skills, and MCP servers, enforces runtime policy through native hooks, and adds optional LLM traffic DLP and audit.
+
 ## ⚔️ Red Teaming & Vulnerability Scanners
 *Offensive tools to test agents for security flaws, loop conditions, and unauthorized actions.*
 
