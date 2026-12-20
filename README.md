@@ -61,6 +61,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - **[Guardrails](https://github.com/guardrails-ai/guardrails)** - A Python framework for validating LLM outputs against structural and semantic rules (e.g., "must return valid JSON," "must not contain PII").
 - **[LiteLLM Guardrails](https://github.com/BerriAI/litellm)** - While known for model proxying, LiteLLM includes built-in guardrail features to filter requests and responses across multiple LLM providers.
 - **[OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard)** - An official OWASP project that detects and blocks AI agent memory poisoning attacks (OWASP ASI06). Provides a drop-in middleware for LangChain, AutoGen, and CrewAI pipelines with real-time threat detection, sanitization hooks, and audit logging. `pip install agent-memory-guard`.
+- **[QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify)** - Offline MIT-licensed Python CLI and stdlib-only stdio MCP server for verifying SHA-256 release manifests with POSIX `dir_fd`/`O_NOFOLLOW` symlink checks, hash-chained evidence bundles (optional Ed25519/SLH-DSA signatures), and exact decimal/multiset reconciliation.
 
 ## 📊 Benchmarks & Datasets
 *Resources to evaluate agent security performance.*
