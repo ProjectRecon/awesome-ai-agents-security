@@ -66,6 +66,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 *Resources to evaluate agent security performance.*
 
 - **[CVE Bench](https://github.com/uiuc-kang-lab/cve-bench)** - A benchmark for evaluating an AI agent's ability to exploit real-world web application vulnerabilities (useful for testing defensive agents).
+- **[Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes)** - Aggregate dataset and verification script for 180 isolated honeypot trials across six AI agent configurations.
 
 ## 🆔 Identity & Authentication
 *Tools to manage agent identity (non-human identities).*
