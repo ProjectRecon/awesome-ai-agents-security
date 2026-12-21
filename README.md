@@ -19,6 +19,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - [Contributing](#-contributing)
 
 ---
+- **[TxGuard](https://github.com/idioma/txguard)** - Pre-sign transaction, token honeypot, and EIP-712 signature firewall for autonomous AI agents holding wallets (6 EVM chains + Solana); simulates unsigned calldata via `eth_simulateV1` and exposes 13 MCP tools, A2A, and x402 returning signed ALLOW/WARN/BLOCK verdicts.
 
 ## 🛡️ Agent Firewalls & Gateways (Runtime Protection)
 *Tools that sit between the agent and the world to filter traffic, prevent unauthorized tool access, and block prompt injections.*
