@@ -71,7 +71,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 *Tools to manage agent identity (non-human identities).*
 
 - **[WSO2](https://github.com/wso2)** - An identity management solution that treats AI agents as first-class identities, enabling secure authentication and authorization for agent actions.
-- **[OneCLI](https://github.com/onecli/onecli)** - Open-source credential vault for AI agents. A Rust HTTP gateway intercepts agent requests and injects API credentials transparently, so agents never handle raw keys. Supports per-agent scoped tokens and AES-256-GCM encryption at rest.
+- **[OneCLI](https://github.com/onecli/onecli)** - Open-source credential vault and gateway for AI agents. Agents call APIs with no real key; the gateway checks per-tool permissions, adds the credential, logs the call, and can hold it for a person's approval. Each agent session has an end date and a chosen set of services. Self-hosted or cloud, with AES-256-GCM encryption at rest.
 
 ---
 
