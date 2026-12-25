@@ -40,6 +40,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 ## 🔍 Static Analysis & Linters
 *Tools to analyze agent configuration and logic code before deployment.*
 
+- **[OREN Sentinel](https://github.com/Oren2022/oren-sentinel)** - A browser-only static analyzer for MCP configurations, agent Skills, permission configs, secret leaks and prompt-injection indicators; runs locally with zero uploads and produces severity-ranked findings with remediation guidance.
 - **[Aguara](https://github.com/garagon/aguara)** - A static security scanner for AI agent skills and MCP server configurations. Detects prompt injection, credential leaks, data exfiltration, and supply-chain attacks with 173 built-in rules, 4 analysis layers, and remediation guidance.
 - **[Agentic Radar](https://github.com/splx-ai/agentic-radar)** - A static analysis tool that visualizes agent workflows (LangGraph, CrewAI, AutoGen). It detects risky tool usage, permission loops, and maps them to known vulnerabilities.
 - **[Agent Bound](https://github.com/ElPaisano/agent-bound)** - A design-time analysis tool that calculates "Agentic Entropy"—a metric to quantify the unpredictability and risk of infinite loops or unconstrained actions in agent architectures.
