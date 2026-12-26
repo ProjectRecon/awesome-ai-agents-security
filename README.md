@@ -46,6 +46,8 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - **[Checkov](https://github.com/bridgecrewio/checkov)** - While primarily for IaC, Checkov includes policies for scanning AI infrastructure and configurations to prevent misconfigurations in deployment.
 - **[ATR (Agent Threat Rules)](https://github.com/Agent-Threat-Rule/agent-threat-rules)** - 108 open-source regex detection rules for AI agent threats (prompt injection, tool poisoning, credential exfiltration, skill compromise). <1ms per scan. Adopted by Cisco AI Defense.
 
+- **[MCP Security Auditor](https://github.com/kentsmallt/apify-mcp-security-auditor)** - An MIT-licensed static auditor for MCP configuration files such as mcp.json. Flags hardcoded secrets, unpinned npx and uvx installs, tool-poisoning patterns, and overly broad filesystem roots, and blocks private-IP targets.
+
 ## 📦 Sandboxing & Isolation Environments
 *Secure runtimes to prevent agents from damaging the host system during code execution.*
 
