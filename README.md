@@ -17,6 +17,7 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 - [Benchmarks & Datasets](#-benchmarks--datasets)
 - [Identity & Authentication](#-identity--authentication)
 - [Contributing](#-contributing)
+- **[procbox](https://github.com/vovanmix-oss/procbox)** - Zero-Docker OS-native subprocess confinement SDK (`procbox-js`) using Linux Landlock/bubblewrap, macOS Seatbelt, and an SSRF-blocking domain proxy.
 
 ---
 
