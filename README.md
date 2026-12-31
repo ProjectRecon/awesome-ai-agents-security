@@ -66,6 +66,8 @@ This list is organized by the **security lifecycle** of an autonomous agent, cov
 *Resources to evaluate agent security performance.*
 
 - **[CVE Bench](https://github.com/uiuc-kang-lab/cve-bench)** - A benchmark for evaluating an AI agent's ability to exploit real-world web application vulnerabilities (useful for testing defensive agents).
+- **[Agentic Misalignment](https://github.com/anthropic-experimental/agentic-misalignment)** - Anthropic's open-source (MIT) evaluation suite testing whether autonomous LLM agents engage in insider-threat behaviors (blackmail, corporate espionage, self-preservation) under simulated company scenarios.
+- **[Small-to-Medium Reasoning Models as Insiders](https://github.com/samliumay/does_small_to_medium_sized_models_can_act_as_insider)** - Open-source (Apache-2.0) follow-up benchmark evaluating 0.75B–36B open-weight reasoning models on renamed Agentic Misalignment insider-threat scenarios.
 
 ## 🆔 Identity & Authentication
 *Tools to manage agent identity (non-human identities).*
